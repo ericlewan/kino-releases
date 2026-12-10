@@ -4,6 +4,15 @@
     <title>Kino</title>
     <language>en</language>
     <item>
+      <title>Kino 2.1.7</title>
+      <pubDate>Thu, 10 Dec 2026 15:49:27 +0200</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>2.1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Settings → For You fits its window again.</b> After the picks loaded, the page grew past the window and took the Settings sidebar with it, so you couldn&#x27;t get to other sections, Playback and subtitles included. It&#x27;s one scrolling page now.</li></ul>]]></description>
+      <enclosure url="https://github.com/ericlewan/kino-releases/releases/download/v2.1.7/Kino-2.1.7.dmg" type="application/octet-stream" sparkle:edSignature="m15jGwYoFf+KXp2sOchrtpysdgzQS8rQ4JcIkSZV95OW7uKL9e5lIMxQDY0uZQImMffvKBphPYF4bC30DeZ2Dg==" length="37222068" />
+    </item>
+    <item>
       <title>Kino 2.1.6</title>
       <pubDate>Mon, 16 Nov 2026 10:26:54 +0200</pubDate>
       <sparkle:version>24</sparkle:version>
