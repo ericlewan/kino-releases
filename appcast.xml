@@ -4,6 +4,15 @@
     <title>Kino</title>
     <language>en</language>
     <item>
+      <title>Kino 2.2</title>
+      <pubDate>Fri, 25 Dec 2026 20:53:23 +0200</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li><b>Kino speaks Ukrainian.</b> Every screen, message and the phone remote are translated, and titles, descriptions and posters follow where there&#x27;s a Ukrainian version. Kino uses your Mac&#x27;s language; to choose another, go to Settings → Library → App language.</li><li><b>Kino&#x27;s Pick follows your language.</b> The first language in Settings → Playback → Audio Languages decides: if a version that plays well lists it, that&#x27;s the one Kino picks.</li><li><b>A clearer list of versions.</b> Each one leads with its picture, sound and languages instead of its file name, and says whether it&#x27;s ready to stream. Filter by language, quality and features, sort by size or by how many people share it, and find versions in your languages grouped near the top.</li><li>The full list of subtitles in the player scrolls.</li></ul>]]></description>
+      <enclosure url="https://github.com/ericlewan/kino-releases/releases/download/v2.2/Kino-2.2.dmg" type="application/octet-stream" sparkle:edSignature="DFqhBGt04PZCqG8LGM5aYK1Z1+eqmrnUmnnO5Qv+t/sRkm9rphq6qDRa1F1M2PnseYEsEzHC3ticajdSbQH1AQ==" length="37416637" />
+    </item>
+    <item>
       <title>Kino 2.1.7</title>
       <pubDate>Thu, 10 Dec 2026 15:49:27 +0200</pubDate>
       <sparkle:version>25</sparkle:version>
